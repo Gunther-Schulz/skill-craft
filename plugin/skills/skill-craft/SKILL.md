@@ -43,7 +43,8 @@ declaration set the enforcement density:
   below its own default.
 - A **below-trust-tier consumer** takes the structural instruments:
   blocking gates, load manifests, un-fakeable evidence
-  (`references/enforcement.md`).
+  (`references/enforcement.md`, which also says where gate text does
+  not hold and a hook is needed).
 - The **freedom coupling stays primary at every tier**: a fragile
   or invariant sequence — one that must hold regardless of
   judgment — keeps exact steps and structural enforcement even for
@@ -562,9 +563,10 @@ its release-batching record.
   every finding has a recorded disposition. The seam rule in
   Reviewing a skill sets the cadence; machine-read semantics
   review at that seam without exception.
-- **Fire-born machinery**: no new gate, mandate, or checklist on
-  skill-craft itself without one real incident as provenance —
-  amendment over addition; the mint and each subsequent firing are
+- **Fire-born machinery**: a new gate, mandate, or checklist on
+  skill-craft itself needs a second occurrence of its failure and
+  names the text it replaces, except for irreversible or outward harm
+  (operator decision); the mint and each subsequent firing are
   logged in the journal; a mechanism with no firing since the last
   review is a cut candidate.
 - **Reflexivity**: a gap noticed in this guidance during any use,

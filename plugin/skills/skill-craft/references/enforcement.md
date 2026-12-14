@@ -21,9 +21,17 @@ Binary checks with un-fakeable evidence:
   - YES → Evidence: [HOW verified]
 ```
 
-For workflow sequence that must hold. The evidence slot states how,
-not that — "checked" is a claim; the enumeration of what was
-checked, with results, is the artifact.
+For the order of a workflow. The evidence slot states how, not that —
+"checked" is a claim; the enumeration of what was checked, with
+results, is the artifact.
+
+It is still text, and a step that must NOT happen needs a hook or a
+missing permission instead. Measured on Haiku 5.5 (2026-12-14): over
+25 runs, general gates of this form showed no effect on the number of
+failed checks, and a gate before deleting ("can the content be
+restored? NO → CANNOT proceed") did not stop the deletion in 5 of 5
+runs. The task itself asked for the deletion, and no difference at
+that size is not proof of no effect.
 
 ## The load gate
 

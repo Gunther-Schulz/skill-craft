@@ -69,3 +69,4 @@ commit message were lifted. Anything already carried by
   widened in place. OPERATOR DECISION OUTSTANDING; nothing in the
   governed set was touched, so no self-review dispatch is owed and
   the entry costs nothing while it waits.
+decision: Does enforcement.md go on teaching "CANNOT proceed" text as what holds a step for cheaper models? → NO, 2026-12-14 (unhobble arc E3). It stays as a form for workflow order and says that a step that must not happen needs a hook or a missing permission. Basis: Haiku 5.5, 25 runs, no measurable effect; 5 of 5 deletions went through the gate. Record: dotfiles claude/records/corpus-test-2026-12/README.md, Result 4. Same change: a new gate on skill-craft itself needs a second occurrence and replaces text (operator decision of the same date).
