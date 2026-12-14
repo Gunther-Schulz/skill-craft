@@ -41,6 +41,13 @@ skill-craft's governed set: `plugin/skills/skill-craft/SKILL.md`,
 repair, or amendment scans this set first; the scan (command + hits)
 is the edit's placement basis.
 
+## Carve-outs
+
+This repository is public. Pushing `main` to `origin` is authorized
+without asking (operator decision, 2026-12-14). The push safeguards
+still run, and a commit that is not yours is checked before it goes out.
+This covers pushes only, not releases or other publishing.
+
 ## Legacy carrier
 
 Legacy `BACKLOG.md` citations resolve at d81e32cd2daee0858cbe56104acf9681e8c34aa2 — the commit before its
