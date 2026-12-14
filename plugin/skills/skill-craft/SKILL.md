@@ -381,8 +381,9 @@ question changes a design is unmeasured).
 The instrument forms — blocking logic, the load gate,
 dispatch-order encoding, phase-boundary commitment gates, handoff
 information flow, the guard lifecycle for shipped hooks — are the
-below-trust-tier and must-hold toolbox:
-`references/enforcement.md`. Applying them to a top-tier consumer's
+toolbox for a below-trust tier and for an order that must hold:
+`references/enforcement.md`. A step that must not happen takes a hook
+or a missing permission, never gate text alone. Applying them to a top-tier consumer's
 judgment work is the register error named above.
 
 ## Architecture

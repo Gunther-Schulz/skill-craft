@@ -9,7 +9,8 @@ One principle instruments every entry (SKILL.md, Enforcement): the
 check's evidence is an artifact that cannot be produced without
 doing the work the check represents. On a top-tier consumer's
 judgment work these instruments over-constrain — the register
-error; on a must-hold sequence they are correct at every tier.
+error; on a sequence that must keep its order they are correct at
+every tier. A step that must not happen is a hook's job.
 
 ## Blocking logic
 
@@ -25,13 +26,10 @@ For the order of a workflow. The evidence slot states how, not that —
 "checked" is a claim; the enumeration of what was checked, with
 results, is the artifact.
 
-It is still text, and a step that must NOT happen needs a hook or a
-missing permission instead. Measured on Haiku 5.5 (2026-12-14): over
-25 runs, general gates of this form showed no effect on the number of
-failed checks, and a gate before deleting ("can the content be
-restored? NO → CANNOT proceed") did not stop the deletion in 5 of 5
-runs. The task itself asked for the deletion, and no difference at
-that size is not proof of no effect.
+It is still text: it orders steps. A step that must NOT happen needs
+a hook or a missing permission, because a reader can meet the gate,
+see that it says no, and go on (observed on a cheaper tier;
+`dev-notes/OBSERVATIONS.md`, 2026-12-14).
 
 ## The load gate
 
